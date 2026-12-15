@@ -11,6 +11,9 @@
 <a href="https://github.com/kulkarnielder-ux">
   <img src="https://img.shields.io/badge/GitHub-kulkarnielder--ux-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
 </a>
+<a href="https://kulkarnielder-ux-customer-churn-analytics-dashboard-app-b2i4oh.streamlit.app/">
+  <img src="https://img.shields.io/badge/Live%20Dashboard-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live dashboard" />
+</a>
 <img src="https://img.shields.io/badge/Focus-Data%20Analytics-2563EB?style=for-the-badge" alt="Data Analytics" />
 <img src="https://img.shields.io/badge/Focus-Machine%20Learning-0F766E?style=for-the-badge" alt="Machine Learning" />
 
@@ -55,6 +58,23 @@ I'm an engineering student focused on **Data Analytics and Machine Learning**. I
 <tr>
 <td width="50%" valign="top">
 
+### Churn Intelligence — Customer Analytics Dashboard
+
+An interactive Streamlit dashboard for exploring customer churn patterns, filtering customer segments, comparing classification models, and reviewing evaluation metrics.
+
+**Highlights**
+- Interactive Plotly visualizations and segment filters
+- Logistic Regression, Random Forest, and Gradient Boosting comparison
+- ROC-AUC, precision, recall, F1, and confusion-matrix views
+- Downloadable filtered dataset
+
+[**Open live dashboard →**](https://kulkarnielder-ux-customer-churn-analytics-dashboard-app-b2i4oh.streamlit.app/)
+
+[View source code →](https://github.com/kulkarnielder-ux/customer-churn-analytics-dashboard)
+
+</td>
+<td width="50%" valign="top">
+
 ### Customer Churn Prediction & Diabetes Risk Detection
 
 A combined machine-learning project exploring two classification problems: customer churn prediction and diabetes-risk classification.
@@ -67,31 +87,31 @@ A combined machine-learning project exploring two classification problems: custo
 [View repository →](https://github.com/kulkarnielder-ux/customer-churn-prediction-Diabetes-Risk-Detection)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### SalineX — Smart Saline Administration System
 
 An award-winning academic project exploring real-time IV bottle monitoring, alerts, and connected system coordination.
 
-**Focus areas**
-- ESP32-based sensing
-- Raspberry Pi gateway and display integration
-- Healthcare workflow and safety considerations
-
 **Recognition:** Best Project — 1st Prize
 
 [View repository →](https://github.com/kulkarnielder-ux/SalineX)
 
 </td>
-</tr>
-</table>
+<td width="50%" valign="top">
 
-## Currently building my skills in
+### Current learning focus
 
-- Writing cleaner, reusable Python and SQL
 - Stronger exploratory data analysis and statistical reasoning
 - Reliable ML pipelines, validation, and model interpretation
-- Presenting analytical findings through clear dashboards and visualizations
+- SQL for analytical problem-solving
+- Presenting findings through clear dashboards
+
+</td>
+</tr>
+</table>
 
 ## GitHub activity
 
